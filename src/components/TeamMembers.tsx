@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Activity, Fingerprint, Zap } from 'lucide-react';
 import team1 from "../Assets/team member/sadam.png";
 import team2 from "../Assets/team member/sharjeel.jpeg";
-import team3 from "../Assets/team member/talha.png";
+// import team3 from "../Assets/team member/talha.png";
 
 const teamMembers = [
    {
@@ -24,15 +24,15 @@ const teamMembers = [
     tag: "CTO",
     pos: "center 20%"
   },
-  {
-    name: "Talha",
-    role: "Project Manager",
-    id: "001-H",
-    img: team3,
-    bio: "Translating business needs into technical execution—developing backend solutions, managing cross-functional teams, and acquiring clients to drive company expansion.",
-    tag: "PM",
-    pos: "center 25%"
-  },
+  // {
+  //   name: "Talha",
+  //   role: "Project Manager",
+  //   id: "001-H",
+  //   img: team3,
+  //   bio: "Translating business needs into technical execution—developing backend solutions, managing cross-functional teams, and acquiring clients to drive company expansion.",
+  //   tag: "PM",
+  //   pos: "center 25%"
+  // },
   
 ];
 
