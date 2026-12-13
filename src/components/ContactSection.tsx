@@ -123,7 +123,7 @@ const ContactSection = () => {
       </div>
 
       {/* BAKU */}
-      <div className="flex items-start gap-4 group">
+      {/* <div className="flex items-start gap-4 group">
         <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
           <Phone className="text-accent" size={20} />
         </div>
@@ -139,10 +139,10 @@ const ContactSection = () => {
             </span>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* USA */}
-      <div className="flex items-start gap-4 group">
+      {/* <div className="flex items-start gap-4 group">
         <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
           <Phone className="text-accent" size={20} />
         </div>
@@ -158,7 +158,7 @@ const ContactSection = () => {
             </span>
           </div>
         </div>
-      </div>
+      </div> */}
     </div>
   </div>
 
